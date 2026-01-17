@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="8" revision="0" build="500"/>
+    <region id="MetaData">
+        <node id="root">
+            <attribute id="GameProject" type="LSString" value=""/>
+            <attribute id="Module" type="LSString" value="9220c395-9fd6-8452-02fe-f395f77569c7"/>
+            <attribute id="Name" type="LSString" value="Astarion_as_Dragonborn_AEE_Bugfix_AkELkA"/>
+            <attribute id="UUID" type="LSString" value="3e32638b-879e-897d-903f-ceabff2afbad"/>
+            <attribute id="UpdatedDependencies" type="bool" value="true"/>
+            <children>
+                <node id="Categories"/>
+            </children>
+        </node>
+    </region>
+</save>
