@@ -1,8 +1,7 @@
-Clawstep - Dragonborn female body
+Clansong - Astarion BT1 - AEE RESCULPT PATCH
 
-[ModIO](https://mod.io/g/baldursgate3/m/dragonborn-body-replacer-dragonborn-cc#description)
-[Nexus](https://www.nexusmods.com/baldursgate3/mods/16384?tab=description)
+[Nexus](https://www.nexusmods.com/baldursgate3/mods/19947?tab=files)
 
-DGB_Body_AkELkA_533a435e-8c13-bc21-7cfc-48c3a322e29a
+Astarion_as_Dragonborn_AEE_Bugfix_AkELkA_9220c395-9fd6-8452-02fe-f395f77569c7
 
 BG3_DATA="E:/El/Games/Steam/steamapps/common/Baldurs Gate 3/Data"
